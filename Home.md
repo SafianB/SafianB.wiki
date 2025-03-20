@@ -7,7 +7,7 @@ Now I've graduated from Universitas Airlangga.
 From there I've experienced as a writer and researcher.
 A long time after graduation I searched for a job in many companies, but I haven't one.
 Very struggle when you live in a country like Indonesia because the government does not pay attention to its citizens. 
-I wish, could work in another country, if you have an application for me, Pls inform me via dm.</p>
-Thanks a lot for your attention. 
+I wish, could work in another country, if you have an application for me, Pls inform me via dm.
+Thanks a lot for your attention.<p/> 
   
 
