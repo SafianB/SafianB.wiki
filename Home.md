@@ -1,7 +1,7 @@
 Welcome to the SafianB Wiki!
 
 20/03/2025<br/>
-<p class="justify-content-justify">Let's start to know about me.
+<p style="text-align: justify;">Let's start to know about me.
 Hi My name is Safin Karunia.
 Now I've graduated from Universitas Airlangga. 
 From there I've experienced as a writer and researcher.
